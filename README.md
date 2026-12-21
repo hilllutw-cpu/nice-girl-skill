@@ -22,7 +22,7 @@ Nice Girl 是一套女性角色圖像與影片產出 Skill：以臉 A／B 與身
 
 | Fleurette | Sweet Butterflies | Frivole |
 | --- | --- | --- |
-| ![Fleurette 項鍊示意](references/templates/locked-halfbody-fleurette.webp) | 原廠小比例蝴蝶圖案，示意圖待補；規範同 Fleurette／Frivole | ![Frivole 項鍊示意](references/templates/media-generation-frivole-0-f30b6091-8929-465c-9d8c-ddca7c41239f.webp) |
+| ![Fleurette 項鍊示意](references/templates/locked-halfbody-fleurette.webp) | ![Sweet Butterflies 項鍊示意](references/templates/sweet-butterflies-lucky-spring.webp) | ![Frivole 項鍊示意](references/templates/media-generation-frivole-0-f30b6091-8929-465c-9d8c-ddca7c41239f.webp) |
 
 範本圖檔案位於 `references/templates/`：
 
@@ -34,6 +34,7 @@ Nice Girl 是一套女性角色圖像與影片產出 Skill：以臉 A／B 與身
 | `fixed-B-face.webp` | 臉 B |
 | `fixed-outfit-body-A.webp` | 身形 A |
 | `locked-halfbody-fleurette.webp` | Fleurette 項鍊示意（半身鎖定） |
+| `sweet-butterflies-lucky-spring.webp` | Sweet Butterflies 項鍊示意（含 Lucky Spring） |
 | `media-generation-frivole-0-f30b6091-8929-465c-9d8c-ddca7c41239f.webp` | Frivole 項鍊示意 |
 
 ## 影片記錄（videos/）
@@ -106,7 +107,7 @@ nice-girl-skill/
 ├── references/
 │   ├── baseline.md            # 基準說明
 │   ├── prompt-template.md     # prompt 模板
-│   └── templates/             # 範本圖：Baseline A、基準整理圖、臉 A、臉 B、身形 A、項鍊示意
+│   └── templates/             # 範本圖：Baseline A、基準整理圖、臉 A、臉 B、身形 A、項鍊三款示意
 └── videos/                    # 耶誕影片與草稿
 ```
 
