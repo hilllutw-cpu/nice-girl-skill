@@ -39,3 +39,15 @@ description: Nice Girl 女性角色圖像產出 Skill。當需要產出、修正
 ## 交付內容
 
 通過檢查的圖片／影片、prompt 與參數記錄、自檢三問題與三專家評審結果、90 分評分。
+
+
+## 四套穿搭
+
+指定穿搭版本時，必讀 [docs/outfits.md](docs/outfits.md)，示意圖存放於 `references/outfits/`，並依該版完整套用、不得混搭：
+
+- 版 1：炭黑細肩帶＋淺藍牛仔褲＋反帽＋Frivole 項鍊
+- 版 2：純白＋灰色 A 字裙＋無帽＋Sweet Butterflies 項鍊
+- 版 3：海軍藍＋燕麥色寬褲＋無帽＋Fleurette 項鍊
+- 版 4：霧霾藍＋米白寬褲＋反帽＋Sweet Butterflies 項鍊
+
+四套上衣皆無紋、短版、露出腰腹；Lucky Spring 僅戴單腕。
