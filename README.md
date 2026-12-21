@@ -18,7 +18,7 @@ Nice Girl 是一套女性角色圖像與影片產出 Skill：以臉 A／B 與身
 
 ### 項鍊三款示意
 
-項鍊三款皆採原廠小比例，不得放大搶眼；淘汰 10／20 長鍊。
+項鍊三款皆採官方產品小比例，不得放大搶眼；淘汰 10／20 長鍊。
 
 | Fleurette | Sweet Butterflies | Frivole |
 | --- | --- | --- |
@@ -60,7 +60,7 @@ Nice Girl 是一套女性角色圖像與影片產出 Skill：以臉 A／B 與身
 - 人物為成年女性，健康、自然、得體；不用未授權真人肖像、商標或受保護角色造型。
 - **上衣**：細肩帶、棉質、無紋素面、短版。
 - **無手套**：雙手裸手，手指與關節正確。
-- **項鍊三款**：Fleurette／Sweet Butterflies／Frivole，皆原廠小比例，不得放大搶眼。
+- **項鍊三款**：Fleurette／Sweet Butterflies／Frivole，皆官方產品小比例，不得放大搶眼。
 - **手鍊**：Lucky Spring，中等鬆度，僅戴於手腕，手腕外不加。
 - **淘汰 10／20**：10 圖案／20 圖案長鍊淘汰；配飾比例太搶眼淘汰。
 - 檔名英文小寫加連字號，不覆蓋原圖；每次記錄 prompt、參數、基準圖與檢查分數。
@@ -116,6 +116,8 @@ nice-girl-skill/
 ## LICENSE 說明
 
 本 repo 採 MIT License，詳見 [LICENSE](LICENSE)：可自由使用、複製、修改與散布，須保留著作權與授權聲明；軟體以「現況」提供，不附任何擔保。範本圖與產出圖的使用仍須遵守本 README 與 docs 的規範及第三方權利。
+
+Fleurette／Sweet Butterflies／Frivole／Lucky Spring 為 Van Cleef & Arpels 產品線名稱，本 repo 僅作造型比例與風格對照參考，未獲該品牌授權，不代表品牌背書或合作關係。產出圖不得宣稱為品牌正品，不得用於仿冒販售；公開或商用前，須自行評估商標與著作權風險。
 
 ## 變更記錄
 

@@ -13,7 +13,7 @@
 頭髮柔順有光澤、髮絲自然不僵硬不過度銳化，
 身形修長、豐滿而緊實，
 上衣為細肩帶、棉質、無紋素面、短版，雙手無手套，
-項鍊[三款擇一：Fleurette／Sweet Butterflies／Frivole，原廠小比例]，
+項鍊[三款擇一：Fleurette／Sweet Butterflies／Frivole，官方產品小比例]，
 手鍊[Lucky Spring，中等鬆度，僅戴於手腕]，
 [姿勢]，[場景]，[光線]，[景別與鏡頭]，高畫質、細節完整
 ```
@@ -27,7 +27,7 @@
 - 頭髮：柔順、髮絲分明但不僵硬、不過度銳化。
 - 上衣：細肩帶、棉質、無紋、短版。
 - 雙手：無手套，手指數量與關節正確。
-- 項鍊三款：Fleurette、Sweet Butterflies、Frivole，皆採原廠小比例。
+- 項鍊三款：Fleurette、Sweet Butterflies、Frivole，皆採官方產品小比例。
 - 手鍊：Lucky Spring，中等鬆度，僅戴於手腕，手腕外不加。
 
 ## 負面描述

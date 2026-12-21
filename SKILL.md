@@ -25,7 +25,7 @@ description: Nice Girl 女性角色圖像產出 Skill。當需要產出、修正
 - 膚色偏黃淘汰；唇腮偏橘淘汰；頭髮僵硬或過度銳化淘汰。
 - 身形修長、豐滿、緊實。
 - 上衣細肩帶、棉質、無紋、短版；無手套。
-- 項鍊三款 Fleurette／Sweet Butterflies／Frivole 原廠小比例；手鍊 Lucky Spring 中等鬆度、僅在手腕、手腕外不加。
+- 項鍊三款 Fleurette／Sweet Butterflies／Frivole 官方產品小比例；手鍊 Lucky Spring 中等鬆度、僅在手腕、手腕外不加。
 - 淘汰 10／20 長鍊；配飾比例太搶眼淘汰。
 
 ## 執行原則

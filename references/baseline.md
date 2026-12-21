@@ -43,7 +43,7 @@
 
 ## 配飾基準：項鍊三款、手鍊
 
-- 項鍊三款擇一：Fleurette／Sweet Butterflies／Frivole，皆採原廠小比例，小巧精緻，不得放大搶眼。
+- 項鍊三款擇一：Fleurette／Sweet Butterflies／Frivole，皆採官方產品小比例，小巧精緻，不得放大搶眼。
 - 手鍊：Lucky Spring，中等鬆度，僅戴於手腕，手腕外不加。
 - 淘汰 10／20：10 圖案／20 圖案長鍊淘汰。
 - 比例太搶眼淘汰：配飾壓過人物與服裝者淘汰重產。
