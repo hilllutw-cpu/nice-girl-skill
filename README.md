@@ -2,11 +2,13 @@
 
 Nice Girl 是一套女性角色圖像與影片產出 Skill：以臉 A／B 與身形 A 為固定基準，依規範與產圖流程執行，交付前通過自檢三問題、三專家評審與 90 分門檻，確保人物一致、品質穩定、結果可重現與可移轉。
 
-## 範本圖展示
+## 範本圖展示（2026-12-21 實際範本照片）
 
-### 基準整理圖
+### Baseline A 與基準整理圖
 
-![基準整理圖](references/templates/baseline-board.jpg)
+| Baseline A | 基準整理圖 |
+| --- | --- |
+| ![Baseline A](references/templates/baseline-A.webp) | ![基準整理圖](references/templates/baseline-board.jpg) |
 
 ### 臉 A、臉 B、身形 A
 
@@ -14,11 +16,38 @@ Nice Girl 是一套女性角色圖像與影片產出 Skill：以臉 A／B 與身
 | --- | --- | --- |
 | ![臉 A](references/templates/fixed-A-face.webp) | ![臉 B](references/templates/fixed-B-face.webp) | ![身形 A](references/templates/fixed-outfit-body-A.webp) |
 
-範本圖檔案位於 `references/templates/`：`baseline-board.jpg`（基準整理圖）、`fixed-A-face.webp`（臉 A）、`fixed-B-face.webp`（臉 B）、`fixed-outfit-body-A.webp`（身形 A）。
+### 項鍊三款示意
+
+項鍊三款皆採原廠小比例，不得放大搶眼；淘汰 10／20 長鍊。
+
+| Fleurette | Sweet Butterflies | Frivole |
+| --- | --- | --- |
+| ![Fleurette 項鍊示意](references/templates/locked-halfbody-fleurette.webp) | 原廠小比例蝴蝶圖案，示意圖待補；規範同 Fleurette／Frivole | ![Frivole 項鍊示意](references/templates/media-generation-frivole-0-f30b6091-8929-465c-9d8c-ddca7c41239f.webp) |
+
+範本圖檔案位於 `references/templates/`：
+
+| 檔案 | 說明 |
+| --- | --- |
+| `baseline-A.webp` | Baseline A（2026-12-21 實際範本照片） |
+| `baseline-board.jpg` | 基準整理圖 |
+| `fixed-A-face.webp` | 臉 A |
+| `fixed-B-face.webp` | 臉 B |
+| `fixed-outfit-body-A.webp` | 身形 A |
+| `locked-halfbody-fleurette.webp` | Fleurette 項鍊示意（半身鎖定） |
+| `media-generation-frivole-0-f30b6091-8929-465c-9d8c-ddca7c41239f.webp` | Frivole 項鍊示意 |
+
+## 影片記錄（videos/）
+
+| 檔案 | 說明 |
+| --- | --- |
+| [videos/christmas-dance-reels-10s.mp4](videos/christmas-dance-reels-10s.mp4) | 耶誕舞蹈 Reels 影片（10 秒） |
+| [videos/christmas-reels-clean-draft.mp4](videos/christmas-reels-clean-draft.mp4) | 耶誕 Reels 乾淨版草稿 |
+
+影片規範見 [docs/video.md](docs/video.md)：首幀抽幀檢查、LOMO 耶誕分鏡與音樂授權記錄。
 
 ## 基準
 
-- **臉 A／B、身形 A**：臉部二選一不得混用；身形以身形 A 為準，修長、豐滿、緊實。
+- **臉 A／B、身形 A**：臉部二選一不得混用；身形以身形 A 為準，修長、豐滿、緊實。Baseline A 與基準整理圖為總覽對照。
 - **眼神眉鼻**：眼神自然有神、眉形柔順對稱、鼻樑鼻頭自然立體。
 - **膚色、唇腮、頭髮**：膚色白皙自然，偏黃淘汰；唇腮自然粉潤，偏橘淘汰；頭髮柔順有光澤，僵硬或過度銳化淘汰。
 - **姿勢、場景、光影、構圖、畫質**：姿勢自然、場景相符、光影一致、構圖符合用途、畫質清晰無破損。
@@ -39,7 +68,7 @@ Nice Girl 是一套女性角色圖像與影片產出 Skill：以臉 A／B 與身
 
 ## 產圖流程
 
-需求確認 → 建立基準（臉 A／B、身形 A、基準整理圖）→ 組裝 prompt → 產圖 → 初檢 → 修正重產 → 自檢三問題 → 三專家評審 → 90 分評分 → 交付歸檔。
+需求確認 → 建立基準（Baseline A、臉 A／B、身形 A、基準整理圖）→ 組裝 prompt → 產圖 → 初檢 → 修正重產 → 自檢三問題 → 三專家評審 → 90 分評分 → 交付歸檔。
 
 詳見 [docs/workflow.md](docs/workflow.md) 與 [references/prompt-template.md](references/prompt-template.md)。
 
@@ -56,6 +85,7 @@ Nice Girl 是一套女性角色圖像與影片產出 Skill：以臉 A／B 與身
 - 影片交付前抽首幀（並抽中段、尾段）檢查，首幀未達 90 分整支不交付。
 - LOMO 耶誕分鏡：底片感暗角與漏光、耶誕場景分鏡（開場／中景／特寫／動態／結尾），濾鏡不得造成膚色偏黃或唇腮偏橘。
 - 音樂：耶誕氛圍、與分鏡節拍對齊、使用有授權音樂並記錄曲名與授權。
+- 實際影片檔見上方「影片記錄（videos/）」。
 
 詳見 [docs/video.md](docs/video.md)。
 
@@ -73,10 +103,11 @@ nice-girl-skill/
 │   ├── workflow.md            # 產圖流程
 │   ├── quality-check.md       # 自檢三問題、三專家、90 分門檻
 │   └── video.md               # 首幀抽幀、LOMO 耶誕分鏡音樂
-└── references/
-    ├── baseline.md            # 基準說明
-    ├── prompt-template.md     # prompt 模板
-    └── templates/             # 範本圖：基準整理圖、臉 A、臉 B、身形 A
+├── references/
+│   ├── baseline.md            # 基準說明
+│   ├── prompt-template.md     # prompt 模板
+│   └── templates/             # 範本圖：Baseline A、基準整理圖、臉 A、臉 B、身形 A、項鍊示意
+└── videos/                    # 耶誕影片與草稿
 ```
 
 移轉時整包複製本 repo，不得只取單一檔案，否則基準、範本圖與檢查標準會遺失。
