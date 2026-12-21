@@ -7,13 +7,13 @@
 - 上衣皆為無紋、短版，露出腰腹。
 - 手腕配飾：Lucky Spring，僅戴單腕，不得雙腕同時佩戴。
 - 未在本文件指定的項目，依 [standards.md](standards.md) 與 [workflow.md](workflow.md) 執行。
-- 示意圖存放路徑：`references/outfits/`。
+- 示意圖存放路徑：`references/outfits/`（`outfit-1.webp` 至 `outfit-4.webp`，總覽 `outfit-board.jpg` 僅供人眼檢查、禁止餵入生圖）。
 
 ## 版 1
 
 - 上衣：炭黑細肩帶，無紋、短版，露出腰腹。
 - 下身：淺藍牛仔褲。
-- 帽子：反帽。
+- 帽子：反帽（黑色反戴棒球帽）。
 - 項鍊：Frivole。
 - 手腕：Lucky Spring 單腕。
 
@@ -37,7 +37,7 @@
 
 - 上衣：霧霾藍，無紋、短版，露出腰腹。
 - 下身：米白寬褲。
-- 帽子：反帽。
+- 帽子：反帽（黑色反戴棒球帽）。
 - 項鍊：Sweet Butterflies。
 - 手腕：Lucky Spring 單腕。
 

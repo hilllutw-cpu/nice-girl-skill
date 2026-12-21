@@ -9,8 +9,8 @@
 
 ## 臉與身形基準
 
-- 臉部基準二選一：臉 A（`references/templates/fixed-A-face.webp`）或臉 B（`references/templates/fixed-B-face.webp`），不得混用兩張臉的特徵。
-- 身形基準：身形 A（`references/templates/fixed-outfit-body-A.webp`）。
+- 臉部基準二選一：臉 A（`references/templates/fixed-a-face.webp`）或臉 B（`references/templates/fixed-b-face.webp`），不得混用兩張臉的特徵。
+- 身形基準：身形 A（`references/templates/fixed-outfit-body-a.webp`）。
 - 基準總覽：基準整理圖 `references/templates/baseline-board.jpg`，產圖前與檢查時對照。
 - 同一系列的髮型、髮色、膚色與氣質保持一致；變更時須在記錄中註明。
 
@@ -30,6 +30,8 @@
 
 身形修長、豐滿而緊實：比例修長、曲線豐滿、線條緊實，不臃腫、不過瘦、不鬆垮。
 
+- **帽子（簽名造型）**：黑色反戴棒球帽、無 logo、帽帶扣在額前、瀏海自然露出；除主題明確要求換帽或無帽外，預設配戴。帽子屬造型層，不作身份判定，身份以臉 A／B 為準。
+
 ## 上衣與雙手
 
 - 上衣固定規格：**細肩帶、棉質、無紋素面、短版**。寬肩帶、有紋路圖案、非棉質光澤、長版者不符合規範。
@@ -37,7 +39,7 @@
 
 ## 項鍊與手鍊
 
-- 項鍊三款擇一：**Fleurette／Sweet Butterflies／Frivole**，皆採官方產品小比例，圖案小巧精緻，不得放大搶眼。
+- **Base 預設項鍊：Fleurette**（Baseline A、臉 A／B、身形 A 範本皆採 Fleurette）；其餘場景三款擇一：**Fleurette／Sweet Butterflies／Frivole**，皆採官方產品小比例，圖案小巧精緻，不得放大搶眼。
 - 手鍊：**Lucky Spring**，中等鬆度，垂墜自然，不勒腕、不過度下垂。
 - **淘汰 10／20**：10 圖案／20 圖案長鍊淘汰，不採用。
 - **比例太搶眼淘汰**：配飾圖案過大、壓過人物與服裝者，該圖淘汰重產。
