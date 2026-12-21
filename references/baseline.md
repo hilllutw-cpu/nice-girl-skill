@@ -2,20 +2,26 @@
 
 本文件定義 Nice Girl 產圖的固定基準。範本圖位於 `templates/`，產圖與檢查時以範本圖為準。
 
-## 範本圖
+## 範本圖登記表（8 圖）
 
-| 基準 | 檔案 | 用途 |
-| --- | --- | --- |
-| 臉 A | `templates/fixed-A-face.webp` | 臉部基準 A，選定後全系列一致 |
-| 臉 B | `templates/fixed-B-face.webp` | 臉部基準 B，選定後全系列一致 |
-| 身形 A | `templates/fixed-outfit-body-A.webp` | 身形與造型比例基準 |
-| 基準整理圖 | `templates/baseline-board.jpg` | 基準總覽，產圖前與檢查時對照 |
+餵圖時須在 prompt 明文排除忽略欄元素；模型不會讀登記表，忽略欄是給操作者下排除指令用的。身形以身形 A 為準，Baseline A 僅作造型總覽與單圖降級用。
+
+| 基準 | 檔案 | 用途 | 取用範圍 | 忽略元素 |
+| --- | --- | --- | --- | --- |
+| Baseline A | `templates/baseline-a.webp` | Base 總覽：造型、身形、Fleurette 預設項鍊 | 帽子、上衣、身形、項鍊比例 | 臉部身份（以臉 A／B 為準）、木牆背景、灰褲 |
+| 臉 A | `templates/fixed-a-face.webp` | 臉部基準 A | 臉、眼神眉鼻、膚色唇腮、髮型 | 灰色背景、帽子、上衣、項鍊、露齒表情（表情非身份特徵） |
+| 臉 B | `templates/fixed-b-face.webp` | 臉部基準 B | 臉、眼神眉鼻、膚色唇腮、髮型 | 灰色背景、帽子、上衣、項鍊、閉唇表情（表情非身份特徵） |
+| 身形 A | `templates/fixed-outfit-body-a.webp` | 身形與造型比例 | 身形、上衣、帽子、Fleurette 比例 | 木牆背景、灰褲；腿部無基準，全身景別須另行確認 |
+| Fleurette | `templates/locked-halfbody-fleurette.webp` | 項鍊款式與比例 | 花形墜形狀與小比例 | 臉部身份、帽子、上衣、木牆背景、灰褲、手鍊（任務未要求手鍊時忽略） |
+| Sweet Butterflies | `templates/sweet-butterflies-lucky-spring.webp` | 項鍊與手鍊款式 | 蝴蝶墜、Lucky Spring 鬆度 | 臉部身份、帽子、上衣、木牆背景、灰褲 |
+| Frivole | `templates/locked-halfbody-frivole.webp` | 項鍊款式與比例 | 四葉墜形狀與小比例 | 臉部身份、帽子、上衣、木牆背景、灰褲、手鍊（任務未要求手鍊時忽略） |
+| 基準整理圖 | `templates/baseline-board.jpg` | 人眼總覽對照 | 僅供人眼檢查 | **禁止餵入生圖**（拼圖會產生多格與多人物） |
 
 ![基準整理圖](templates/baseline-board.jpg)
 
-| 臉 A | 臉 B | 身形 A |
-| --- | --- | --- |
-| ![臉 A](templates/fixed-A-face.webp) | ![臉 B](templates/fixed-B-face.webp) | ![身形 A](templates/fixed-outfit-body-A.webp) |
+## 帽子基準
+
+簽名造型為黑色反戴棒球帽、無 logo／文字；帽簷朝後，調節帶與金屬扣位於額前上方，瀏海自然露出。除任務明示換帽或無帽外，不得改成正戴、貝雷帽、水兵帽或其他帽型。帽子屬造型層，不取代臉 A／B 身份基準；帽扣金屬色不列入檢查。
 
 ## 人物基準：臉 A／B、身形 A
 
