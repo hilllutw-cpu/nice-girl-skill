@@ -122,3 +122,15 @@ Fleurette／Sweet Butterflies／Frivole／Lucky Spring 為 Van Cleef & Arpels �
 ## 變更記錄
 
 見 [CHANGELOG.md](CHANGELOG.md)。
+
+
+## 四套穿搭
+
+四套固定穿搭規範見 [docs/outfits.md](docs/outfits.md)，示意圖存放於 `references/outfits/`：
+
+- 版 1：炭黑細肩帶＋淺藍牛仔褲＋反帽＋Frivole
+- 版 2：純白＋灰色 A 字裙＋無帽＋Sweet Butterflies
+- 版 3：海軍藍＋燕麥色寬褲＋無帽＋Fleurette
+- 版 4：霧霾藍＋米白寬褲＋反帽＋Sweet Butterflies
+
+四套上衣皆無紋、短版、露出腰腹；Lucky Spring 僅戴單腕。
