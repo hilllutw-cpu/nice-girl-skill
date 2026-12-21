@@ -2,19 +2,19 @@
 
 Nice Girl 是一套女性角色圖像與影片產出 Skill：以臉 A／B 與身形 A 為固定基準，依規範與產圖流程執行，交付前通過自檢三問題、三專家評審與 90 分門檻，確保人物一致、品質穩定、結果可重現與可移轉。
 
-## 範本圖展示（2026-12-21 實際範本照片）
+## 範本圖展示（範本圖（AI 生成／修圖））
 
 ### Baseline A 與基準整理圖
 
 | Baseline A | 基準整理圖 |
 | --- | --- |
-| ![Baseline A](references/templates/baseline-A.webp) | ![基準整理圖](references/templates/baseline-board.jpg) |
+| ![Baseline A](references/templates/baseline-a.webp) | ![基準整理圖](references/templates/baseline-board.jpg) |
 
 ### 臉 A、臉 B、身形 A
 
 | 臉 A | 臉 B | 身形 A |
 | --- | --- | --- |
-| ![臉 A](references/templates/fixed-A-face.webp) | ![臉 B](references/templates/fixed-B-face.webp) | ![身形 A](references/templates/fixed-outfit-body-A.webp) |
+| ![臉 A](references/templates/fixed-a-face.webp) | ![臉 B](references/templates/fixed-b-face.webp) | ![身形 A](references/templates/fixed-outfit-body-a.webp) |
 
 ### 項鍊三款示意
 
@@ -22,20 +22,24 @@ Nice Girl 是一套女性角色圖像與影片產出 Skill：以臉 A／B 與身
 
 | Fleurette | Sweet Butterflies | Frivole |
 | --- | --- | --- |
-| ![Fleurette 項鍊示意](references/templates/locked-halfbody-fleurette.webp) | ![Sweet Butterflies 項鍊示意](references/templates/sweet-butterflies-lucky-spring.webp) | ![Frivole 項鍊示意](references/templates/media-generation-frivole-0-f30b6091-8929-465c-9d8c-ddca7c41239f.webp) |
+| ![Fleurette 項鍊示意](references/templates/locked-halfbody-fleurette.webp) | ![Sweet Butterflies 項鍊示意](references/templates/sweet-butterflies-lucky-spring.webp) | ![Frivole 項鍊示意](references/templates/locked-halfbody-frivole.webp) |
 
 範本圖檔案位於 `references/templates/`：
 
 | 檔案 | 說明 |
 | --- | --- |
-| `baseline-A.webp` | Baseline A（2026-12-21 實際範本照片） |
+| `baseline-a.webp` | Baseline A（範本圖（AI 生成／修圖）） |
 | `baseline-board.jpg` | 基準整理圖 |
-| `fixed-A-face.webp` | 臉 A |
-| `fixed-B-face.webp` | 臉 B |
-| `fixed-outfit-body-A.webp` | 身形 A |
+| `fixed-a-face.webp` | 臉 A |
+| `fixed-b-face.webp` | 臉 B |
+| `fixed-outfit-body-a.webp` | 身形 A |
 | `locked-halfbody-fleurette.webp` | Fleurette 項鍊示意（半身鎖定） |
 | `sweet-butterflies-lucky-spring.webp` | Sweet Butterflies 項鍊示意（含 Lucky Spring） |
-| `media-generation-frivole-0-f30b6091-8929-465c-9d8c-ddca7c41239f.webp` | Frivole 項鍊示意 |
+| `locked-halfbody-frivole.webp` | Frivole 項鍊示意 |
+
+## 四套穿搭
+
+四套固定穿搭見 [docs/outfits.md](docs/outfits.md)，示意圖在 `references/outfits/`，不得混搭。
 
 ## 影片記錄（videos/）
 
@@ -44,7 +48,7 @@ Nice Girl 是一套女性角色圖像與影片產出 Skill：以臉 A／B 與身
 | [videos/christmas-dance-reels-10s.mp4](videos/christmas-dance-reels-10s.mp4) | 耶誕舞蹈 Reels 影片（10 秒） |
 | [videos/christmas-reels-clean-draft.mp4](videos/christmas-reels-clean-draft.mp4) | 耶誕 Reels 乾淨版草稿 |
 
-影片規範見 [docs/video.md](docs/video.md)：首幀抽幀檢查、LOMO 耶誕分鏡與音樂授權記錄。
+影片不隨 skill zip 移轉，僅為 repo 記錄。影片規範見 [docs/video.md](docs/video.md)：首幀抽幀檢查、LOMO 耶誕分鏡與音樂授權記錄。
 
 ## 基準
 
@@ -77,7 +81,7 @@ Nice Girl 是一套女性角色圖像與影片產出 Skill：以臉 A／B 與身
 
 1. **自檢三問題**：基準對嗎？淘汰項有嗎？能交付嗎？任一不過即修正重產。
 2. **三專家評審**：人物專家、造型專家、畫面專家分別把關，任一否決即不通過。
-3. **90 分門檻**：總分 100，90 分以上才可交付；80–89 分修正重產；80 分以下重建基準；淘汰項（膚色偏黃、唇腮橘、頭髮僵硬銳化、混臉、10／20、比例太搶眼、手腕外飾品、手套、上衣規格不符）一票否決。
+3. **90 分門檻**：總分 100，90 分以上才可交付；80–89 分修正重產；79 分以下（<80）重建基準；淘汰項（膚色偏黃、唇腮橘、頭髮僵硬銳化、混臉、10／20、比例太搶眼、手腕外飾品、手套、上衣規格不符）一票否決。
 
 詳見 [docs/quality-check.md](docs/quality-check.md)。
 
@@ -90,15 +94,17 @@ Nice Girl 是一套女性角色圖像與影片產出 Skill：以臉 A／B 與身
 
 詳見 [docs/video.md](docs/video.md)。
 
-## Repo 結構（完整可移轉）
+## Repo 結構（skill 本體可移轉；zip 不含影片記錄）
 
 ```text
 nice-girl-skill/
 ├── README.md                  # 本說明
 ├── SKILL.md                   # Skill 入口
-├── nice-girl-skill.zip        # Skill 封裝檔
+├── nice-girl-skill-v1.1.0.zip # Skill 封裝檔（對應 v1.1.0）
 ├── CHANGELOG.md               # 變更記錄
-├── LICENSE                    # MIT 授權
+├── LICENSE                    # MIT 授權（文件與模板文字）
+├── INSTALL.md                 # 安裝與 smoke test
+├── NOTICE.md                  # 資產與授權分層
 ├── docs/
 │   ├── standards.md           # 規範
 │   ├── workflow.md            # 產圖流程
@@ -111,26 +117,14 @@ nice-girl-skill/
 └── videos/                    # 耶誕影片與草稿
 ```
 
-移轉時整包複製本 repo，不得只取單一檔案，否則基準、範本圖與檢查標準會遺失。
+目前版本 v1.1.0。移轉時整包複製本 repo 或下載對應版號 zip，不得只取單一檔案，否則基準、範本圖與檢查標準會遺失。安裝方式見 [INSTALL.md](INSTALL.md)，資產授權見 [NOTICE.md](NOTICE.md)。
 
 ## LICENSE 說明
 
-本 repo 採 MIT License，詳見 [LICENSE](LICENSE)：可自由使用、複製、修改與散布，須保留著作權與授權聲明；軟體以「現況」提供，不附任何擔保。範本圖與產出圖的使用仍須遵守本 README 與 docs 的規範及第三方權利。
+授權分層：文件、流程與 prompt 模板採 MIT License，詳見 [LICENSE](LICENSE)，可自由使用、複製、修改與散布，須保留著作權與授權聲明；範本圖與影片不隨 MIT 授權再散布，僅供基準對照，詳見 [NOTICE.md](NOTICE.md)。
 
 Fleurette／Sweet Butterflies／Frivole／Lucky Spring 為 Van Cleef & Arpels 產品線名稱，本 repo 僅作造型比例與風格對照參考，未獲該品牌授權，不代表品牌背書或合作關係。產出圖不得宣稱為品牌正品，不得用於仿冒販售；公開或商用前，須自行評估商標與著作權風險。
 
 ## 變更記錄
 
 見 [CHANGELOG.md](CHANGELOG.md)。
-
-
-## 四套穿搭
-
-四套固定穿搭規範見 [docs/outfits.md](docs/outfits.md)，示意圖存放於 `references/outfits/`：
-
-- 版 1：炭黑細肩帶＋淺藍牛仔褲＋反帽＋Frivole
-- 版 2：純白＋灰色 A 字裙＋無帽＋Sweet Butterflies
-- 版 3：海軍藍＋燕麥色寬褲＋無帽＋Fleurette
-- 版 4：霧霾藍＋米白寬褲＋反帽＋Sweet Butterflies
-
-四套上衣皆無紋、短版、露出腰腹；Lucky Spring 僅戴單腕。

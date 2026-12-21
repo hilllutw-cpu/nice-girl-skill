@@ -1,5 +1,6 @@
 ---
 name: nice-girl
+version: 1.1.0
 description: Nice Girl 女性角色圖像產出 Skill。當需要產出、修正或檢查女性角色圖像或影片，並要求臉 A／B 與身形 A 基準、眼神眉鼻、膚色唇腮與頭髮淘汰規則、上衣與項鍊手鍊規範、產圖流程、自檢三問題三專家 90 分門檻、影片首幀抽幀或 LOMO 耶誕分鏡音樂時使用。
 ---
 
@@ -18,13 +19,18 @@ description: Nice Girl 女性角色圖像產出 Skill。當需要產出、修正
 5. [docs/video.md](docs/video.md)：影片首幀抽幀、LOMO 耶誕分鏡與音樂。
 6. [references/prompt-template.md](references/prompt-template.md)：prompt 與負面描述模板。
 
+## 四套穿搭
+
+依 [docs/outfits.md](docs/outfits.md) 指定版本完整套用，不得混搭；示意圖 `references/outfits/outfit-1.webp` 至 `outfit-4.webp`。
+
 ## 核心基準（不得漏項）
 
 - 臉 A／臉 B 二選一、身形 A；範本圖在 `references/templates/`（含基準整理圖）。
 - 眼神自然有神、眉形柔順、鼻樑鼻頭自然。
 - 膚色偏黃淘汰；唇腮偏橘淘汰；頭髮僵硬或過度銳化淘汰。
 - 身形修長、豐滿、緊實。
-- 上衣細肩帶、棉質、無紋、短版；無手套。
+- 黑色反戴棒球帽（簽名造型、無 logo、瀏海露出）；上衣細肩帶、棉質、無紋、短版；無手套。
+- Base 預設項鍊為 Fleurette。
 - 項鍊三款 Fleurette／Sweet Butterflies／Frivole 官方產品小比例；手鍊 Lucky Spring 中等鬆度、僅在手腕、手腕外不加。
 - 淘汰 10／20 長鍊；配飾比例太搶眼淘汰。
 
@@ -39,15 +45,3 @@ description: Nice Girl 女性角色圖像產出 Skill。當需要產出、修正
 ## 交付內容
 
 通過檢查的圖片／影片、prompt 與參數記錄、自檢三問題與三專家評審結果、90 分評分。
-
-
-## 四套穿搭
-
-指定穿搭版本時，必讀 [docs/outfits.md](docs/outfits.md)，示意圖存放於 `references/outfits/`，並依該版完整套用、不得混搭：
-
-- 版 1：炭黑細肩帶＋淺藍牛仔褲＋反帽＋Frivole 項鍊
-- 版 2：純白＋灰色 A 字裙＋無帽＋Sweet Butterflies 項鍊
-- 版 3：海軍藍＋燕麥色寬褲＋無帽＋Fleurette 項鍊
-- 版 4：霧霾藍＋米白寬褲＋反帽＋Sweet Butterflies 項鍊
-
-四套上衣皆無紋、短版、露出腰腹；Lucky Spring 僅戴單腕。

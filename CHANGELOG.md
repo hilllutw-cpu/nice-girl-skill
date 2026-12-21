@@ -4,11 +4,19 @@
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-21
+
+### Fixed
+
+- Baseline A 項鍊改 Fleurette 為 Base 預設；臉 A 上衣改細肩帶素面、臉 B 移除麥克風與背景污染並改 Fleurette、身形 A 項鍊改 Fleurette。
+- 黑色反戴棒球帽定義為簽名造型並同步 prompt 與檢查清單。
+- baseline.md 補 8 圖登記表與取用／忽略清單；基準整理圖重製並註明禁止餵圖。
+- 80 分邊界改為 79 分以下（<80）重建；workflow 補自檢三問題與三專家順序。
+- 範本檔名全小寫；新增 INSTALL.md 與 NOTICE.md；zip 改版號封裝。
+
 ### Added
 
-- 完整可移轉結構：`SKILL.md`、`docs/`、`references/`、`references/templates/`。
-- 範本圖：臉 A、臉 B、身形 A 與基準整理圖。
-- 規範、產圖流程、90 分檢查（自檢三問題、三專家評審）與影片文件。
+- `INSTALL.md`、`NOTICE.md`、8 圖登記表與版號化 zip（不含影片記錄）。
 
 ## [1.0.0] - 2026-12-21
 
