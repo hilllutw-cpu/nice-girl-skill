@@ -45,3 +45,11 @@ description: Nice Girl 女性角色圖像產出 Skill。當需要產出、修正
 ## 交付內容
 
 通過檢查的圖片／影片、prompt 與參數記錄、自檢三問題與三專家評審結果、90 分評分。
+
+## 2026-12-22 規範更新
+
+- 門檻：88 為實務可交付、90 為理想（取代舊 90 硬門檻）；服裝可 85；專案主同人判斷優先於分數。
+- Menu 主要人物只有 Face A；EXP／POSE／OUTFIT 只是表情／動作／服裝；臉B、Baseline A、身形A 為參考不可選。
+- 外部目錄只取 POSE；服飾太舊不取；沒有其他角色，外部人物只作髮型參考。
+- Mid tone 色調、去AI感自然質感、Baseline A tiny waist＋腹部柔軟有肉感無腹肌線、乾淨重生不修舊圖。
+- 新增文件：[docs/face-spec.md](docs/face-spec.md)、[docs/workflow-qc.md](docs/workflow-qc.md)、[docs/expression-anchors.md](docs/expression-anchors.md)、[docs/hair-and-looks.md](docs/hair-and-looks.md)（自建髮型 NG-HAIR-01～10、自建服裝 NG-OUTFIT-N01～N10，示意圖原圖不公開）。
