@@ -1,0 +1,855 @@
+{
+  "meta": {
+    "name": "Nice Girl Catalog",
+    "version": "2.0",
+    "updated": "2026-12-22",
+    "records": 71,
+    "owner": "Hill",
+    "private": true,
+    "note": "ID綁圖，參考順序1姿勢2服裝3人物4表情；不拼接外部網址；上公開GitHub前逐項核准"
+  },
+  "standards": {
+    "identity": {
+      "face": "NG-CHAR-FACE-A",
+      "expression": "NG-EXP-E00",
+      "rule": "臉A唯一生臉主基準，臉B只作上限，Baseline A不生臉，身形A裁肩以下",
+      "selectable_character": "NG-CHAR-FACE-A only",
+      "references_not_selectable": [
+        "NG-CHAR-FACE-B 上限",
+        "NG-BASELINE-A 腰/半身",
+        "NG-BODY-A 比例",
+        "EXT-CHAR-UCF-001 外部範例"
+      ]
+    },
+    "body": {
+      "waist_reference": "NG-BASELINE-A",
+      "spec": "tiny waist練出來的腰，曲線精壯結實、有力量、不肥但有肉感，長腰腹段，腰圍明顯小於胸臀",
+      "avoid": "骨感、鬆軟肥、粗壯肌肉、短腰腹直筒腰",
+      "abdomen": "tiny waist長腰腹段，腹部平坦微肉感，微腹肌可，不要太緊實乾瘦，也不要肥凸腹；裙褲腰低一點露完整腰腹",
+      "bust": "豐滿高挺有存在感，自然不誇張不網紅；運動背心版也要讀得出曲線",
+      "quantified": "Body A拆解：165cm/59kg 三圍94-63-93 WHR0.68 7.4頭身 肩40骨盆≤38 大腿54 上臂27；豐滿版沙漏，腰/胸寬圖面0.78-0.84，罩杯僅內部不進prompt",
+      "main_template": "NG-BODY-TEMPLATE-02"
+    },
+    "color": {
+      "name": "Mid tone",
+      "spec": "中性微暖日光、粉白膚帶血色、灰蜂蜜髮、低中飽和、淺暖米灰背景",
+      "avoid": "過淡、偏黃橘、冷灰背景、精緻化美顏"
+    },
+    "texture": "自然膚質毛孔、碎髮、輕微膠片顆粒，禁瓷化/美顏濾鏡/過銳；後製只加顆粒不模糊",
+    "qc": {
+      "gate": 88,
+      "ideal": 90,
+      "experts": [
+        "身份眼神",
+        "攝影彩妝髮型",
+        "服裝身形敵對"
+      ],
+      "rule": "低於88不宣稱定版，Hill同人判斷優先；下腹外凸（懷孕感）直接淘汰，不交付"
+    },
+    "workflow": "規格鎖定後乾淨重生，不拿舊圖一直修；舊候選只作對比",
+    "source_policy": "外部目錄只取POSE姿勢；服飾太舊款不符合時宜不取；人物只有Nice Girl Face A，沒有其他角色，外部人物不入庫；例外：外部人物只可作髮型造型參考，不取臉不取身份",
+    "sketch_framework": "五關：1姿勢玩偶定動勢 2身形玩偶定體積 3臉部玩偶定身份幾何 4身份臉定神韻 5髮型服裝妝容定外型；每加一層回頭檢查大結構；縮圖/灰階/分區遮罩檢查"
+  },
+  "records": [
+    {
+      "id": "NG-CHAR-FACE-A",
+      "type": "character",
+      "name": "Nice Girl 臉 A（自然主基準）",
+      "category": "身份",
+      "asset": "assets/character/NG-CHAR-FACE-A.webp",
+      "role": "identity",
+      "status": "locked",
+      "tags": [
+        "face",
+        "primary",
+        "88-90"
+      ],
+      "notes": "定臉臉高≥35-40%，半身≥30%"
+    },
+    {
+      "id": "NG-CHAR-FACE-B",
+      "type": "character",
+      "name": "Nice Girl 臉 B（精修上限）",
+      "category": "身份上限",
+      "asset": "assets/character/NG-CHAR-FACE-B.webp",
+      "role": "identity_ceiling",
+      "status": "locked",
+      "tags": [
+        "face",
+        "ceiling"
+      ]
+    },
+    {
+      "id": "NG-BODY-A",
+      "type": "body",
+      "name": "Nice Girl 身形/服裝比例 A",
+      "category": "身形",
+      "asset": "assets/character/NG-BODY-A.webp",
+      "role": "body",
+      "status": "locked",
+      "tags": [
+        "body",
+        "7.5-heads"
+      ]
+    },
+    {
+      "id": "NG-BASELINE-A",
+      "type": "character",
+      "name": "Baseline A 半身基準",
+      "category": "半身",
+      "asset": "assets/character/NG-BASELINE-A.webp",
+      "role": "halfbody_reference",
+      "status": "locked",
+      "tags": [
+        "baseline",
+        "halfbody"
+      ]
+    },
+    {
+      "id": "EXT-CHAR-UCF-001",
+      "type": "character",
+      "name": "UCF-001 深色捲髮女性（外部目錄縮圖）",
+      "category": "外部範例",
+      "asset": "assets/character/EXT-CHAR-UCF-001-thumbnail.jpg",
+      "role": "identity",
+      "status": "excluded_old_or_external",
+      "tags": [
+        "external",
+        "UCF-001"
+      ]
+    },
+    {
+      "id": "NG-EXP-E00",
+      "type": "expression",
+      "name": "表情錨點 E00 靜態淺笑",
+      "category": "A級核心",
+      "asset": "assets/expression/NG-EXP-E00.jpg",
+      "role": "expression_anchor",
+      "status": "approved_anchor",
+      "tags": [
+        "expression",
+        "E00"
+      ]
+    },
+    {
+      "id": "NG-EXP-E01",
+      "type": "expression",
+      "name": "表情錨點 E01 中性淺表情",
+      "category": "A級核心",
+      "asset": "assets/expression/NG-EXP-E01.jpg",
+      "role": "expression_anchor",
+      "status": "approved_anchor",
+      "tags": [
+        "expression",
+        "E01"
+      ]
+    },
+    {
+      "id": "NG-EXP-E02",
+      "type": "expression",
+      "name": "表情錨點 E02 淺笑露齒",
+      "category": "A級核心",
+      "asset": "assets/expression/NG-EXP-E02.jpg",
+      "role": "expression_anchor",
+      "status": "approved_anchor",
+      "tags": [
+        "expression",
+        "E02"
+      ]
+    },
+    {
+      "id": "NG-EXP-E06",
+      "type": "expression",
+      "name": "表情錨點 E06 揮手開心",
+      "category": "A級核心",
+      "asset": "assets/expression/NG-EXP-E06.jpg",
+      "role": "expression_anchor",
+      "status": "approved_anchor",
+      "tags": [
+        "expression",
+        "E06"
+      ]
+    },
+    {
+      "id": "NG-EXP-E09",
+      "type": "expression",
+      "name": "表情錨點 E09 驚訝揮手",
+      "category": "A級核心",
+      "asset": "assets/expression/NG-EXP-E09.jpg",
+      "role": "expression_anchor",
+      "status": "approved_anchor",
+      "tags": [
+        "expression",
+        "E09"
+      ]
+    },
+    {
+      "id": "NG-EXP-E14",
+      "type": "expression",
+      "name": "表情錨點 E14 結尾淺笑",
+      "category": "A級核心",
+      "asset": "assets/expression/NG-EXP-E14.jpg",
+      "role": "expression_anchor",
+      "status": "approved_anchor",
+      "tags": [
+        "expression",
+        "E14"
+      ]
+    },
+    {
+      "id": "NG-EXP-E15",
+      "type": "expression",
+      "name": "表情錨點 E15 指槍微笑",
+      "category": "A級核心",
+      "asset": "assets/expression/NG-EXP-E15.jpg",
+      "role": "expression_anchor",
+      "status": "approved_anchor",
+      "tags": [
+        "expression",
+        "E15"
+      ]
+    },
+    {
+      "id": "NG-EXP-E16",
+      "type": "expression",
+      "name": "表情錨點 E16 開口大笑",
+      "category": "A級核心",
+      "asset": "assets/expression/NG-EXP-E16.jpg",
+      "role": "expression_anchor",
+      "status": "approved_anchor",
+      "tags": [
+        "expression",
+        "E16"
+      ]
+    },
+    {
+      "id": "NG-POSE-SEATED-P002",
+      "type": "pose",
+      "name": "坐姿・單手支撐雙腿斜向前伸（front）",
+      "category": "坐姿",
+      "asset": "assets/pose/NG-POSE-SEATED-P002-front.png",
+      "role": "pose",
+      "status": "imported",
+      "tags": [
+        "seated",
+        "front",
+        "full_single_P002"
+      ],
+      "notes": "源自外部目錄 full_single_P002@front"
+    },
+    {
+      "id": "NG-POSE-GESTURE-01",
+      "type": "pose",
+      "name": "手勢舞範本幀 01",
+      "category": "手勢舞半身",
+      "asset": "assets/pose/NG-POSE-GESTURE-01.jpg",
+      "role": "pose",
+      "status": "approved_template",
+      "tags": [
+        "gesture",
+        "halfbody",
+        "01"
+      ]
+    },
+    {
+      "id": "NG-POSE-GESTURE-02",
+      "type": "pose",
+      "name": "手勢舞範本幀 02",
+      "category": "手勢舞半身",
+      "asset": "assets/pose/NG-POSE-GESTURE-02.jpg",
+      "role": "pose",
+      "status": "approved_template",
+      "tags": [
+        "gesture",
+        "halfbody",
+        "02"
+      ]
+    },
+    {
+      "id": "NG-POSE-GESTURE-03",
+      "type": "pose",
+      "name": "手勢舞範本幀 03",
+      "category": "手勢舞半身",
+      "asset": "assets/pose/NG-POSE-GESTURE-03.jpg",
+      "role": "pose",
+      "status": "approved_template",
+      "tags": [
+        "gesture",
+        "halfbody",
+        "03"
+      ]
+    },
+    {
+      "id": "NG-POSE-GESTURE-04",
+      "type": "pose",
+      "name": "手勢舞範本幀 04",
+      "category": "手勢舞半身",
+      "asset": "assets/pose/NG-POSE-GESTURE-04.jpg",
+      "role": "pose",
+      "status": "approved_template",
+      "tags": [
+        "gesture",
+        "halfbody",
+        "04"
+      ]
+    },
+    {
+      "id": "NG-POSE-GESTURE-05",
+      "type": "pose",
+      "name": "手勢舞範本幀 05",
+      "category": "手勢舞半身",
+      "asset": "assets/pose/NG-POSE-GESTURE-05.jpg",
+      "role": "pose",
+      "status": "approved_template",
+      "tags": [
+        "gesture",
+        "halfbody",
+        "05"
+      ]
+    },
+    {
+      "id": "NG-POSE-GESTURE-06",
+      "type": "pose",
+      "name": "手勢舞範本幀 06",
+      "category": "手勢舞半身",
+      "asset": "assets/pose/NG-POSE-GESTURE-06.jpg",
+      "role": "pose",
+      "status": "approved_template",
+      "tags": [
+        "gesture",
+        "halfbody",
+        "06"
+      ]
+    },
+    {
+      "id": "NG-POSE-GESTURE-07",
+      "type": "pose",
+      "name": "手勢舞範本幀 07",
+      "category": "手勢舞半身",
+      "asset": "assets/pose/NG-POSE-GESTURE-07.jpg",
+      "role": "pose",
+      "status": "approved_template",
+      "tags": [
+        "gesture",
+        "halfbody",
+        "07"
+      ]
+    },
+    {
+      "id": "NG-POSE-GESTURE-08",
+      "type": "pose",
+      "name": "手勢舞範本幀 08",
+      "category": "手勢舞半身",
+      "asset": "assets/pose/NG-POSE-GESTURE-08.jpg",
+      "role": "pose",
+      "status": "approved_template",
+      "tags": [
+        "gesture",
+        "halfbody",
+        "08"
+      ]
+    },
+    {
+      "id": "NG-POSE-GESTURE-09",
+      "type": "pose",
+      "name": "手勢舞範本幀 09",
+      "category": "手勢舞半身",
+      "asset": "assets/pose/NG-POSE-GESTURE-09.jpg",
+      "role": "pose",
+      "status": "approved_template",
+      "tags": [
+        "gesture",
+        "halfbody",
+        "09"
+      ]
+    },
+    {
+      "id": "NG-POSE-GESTURE-10",
+      "type": "pose",
+      "name": "手勢舞範本幀 10",
+      "category": "手勢舞半身",
+      "asset": "assets/pose/NG-POSE-GESTURE-10.jpg",
+      "role": "pose",
+      "status": "approved_template",
+      "tags": [
+        "gesture",
+        "halfbody",
+        "10"
+      ]
+    },
+    {
+      "id": "NG-OUTFIT-INITIAL",
+      "type": "outfit",
+      "name": "初始定裝",
+      "category": "初始",
+      "asset": "assets/character/NG-BODY-A.webp",
+      "role": "outfit",
+      "status": "locked_spec",
+      "tags": [
+        "initial",
+        "engineer-pants"
+      ]
+    },
+    {
+      "id": "NG-OUTFIT-01",
+      "type": "outfit",
+      "name": "版1 率性街頭",
+      "category": "四套穿搭",
+      "asset": "assets/outfit/NG-OUTFIT-01-street.webp",
+      "role": "outfit",
+      "status": "spec_locked",
+      "tags": [
+        "street",
+        "jeans"
+      ]
+    },
+    {
+      "id": "NG-OUTFIT-02",
+      "type": "outfit",
+      "name": "版2 清新甜美約會",
+      "category": "四套穿搭",
+      "asset": "assets/outfit/NG-OUTFIT-02-date.webp",
+      "role": "outfit",
+      "status": "spec_locked",
+      "tags": [
+        "date",
+        "skirt"
+      ]
+    },
+    {
+      "id": "NG-OUTFIT-03",
+      "type": "outfit",
+      "name": "版3 輕熟極簡都會",
+      "category": "四套穿搭",
+      "asset": "assets/outfit/NG-OUTFIT-03-city.webp",
+      "role": "outfit",
+      "status": "spec_locked",
+      "tags": [
+        "city"
+      ]
+    },
+    {
+      "id": "NG-OUTFIT-04",
+      "type": "outfit",
+      "name": "版4 柔和度假鬆弛",
+      "category": "四套穿搭",
+      "asset": "assets/outfit/NG-OUTFIT-04-resort.webp",
+      "role": "outfit",
+      "status": "spec_locked",
+      "tags": [
+        "resort"
+      ]
+    },
+    {
+      "id": "NG-OUTFIT-PRIORITY-01",
+      "type": "outfit",
+      "name": "優先服裝 1（Hill 上傳）",
+      "category": "優先",
+      "asset": "assets/outfit/NG-OUTFIT-PRIORITY-01.png",
+      "role": "outfit",
+      "status": "priority",
+      "tags": [
+        "priority",
+        "passed-88-halfbody"
+      ]
+    },
+    {
+      "id": "NG-OUTFIT-PRIORITY-02",
+      "type": "outfit",
+      "name": "優先服裝 2（Hill 上傳）",
+      "category": "優先",
+      "asset": "assets/outfit/NG-OUTFIT-PRIORITY-02.png",
+      "role": "outfit",
+      "status": "priority",
+      "tags": [
+        "priority",
+        "face-drift-risk"
+      ]
+    },
+    {
+      "id": "EXT-OUTFIT-SUM-0087",
+      "type": "outfit",
+      "name": "SUM-0087 粉色絲帶吊帶衫・牛仔迷你裙",
+      "category": "外部範例",
+      "asset": "assets/outfit/EXT-OUTFIT-SUM-0087.png",
+      "role": "outfit",
+      "status": "excluded_old_or_external",
+      "tags": [
+        "external",
+        "SUM-0087",
+        "summer"
+      ]
+    },
+    {
+      "id": "NG-ACC-FRIVOLE",
+      "type": "accessory",
+      "name": "Frivole 小款項鍊",
+      "category": "首飾",
+      "role": "accessory",
+      "status": "locked_spec",
+      "tags": [
+        "jewelry"
+      ]
+    },
+    {
+      "id": "NG-ACC-FLEURETTE",
+      "type": "accessory",
+      "name": "Fleurette 小款項鍊",
+      "category": "首飾",
+      "role": "accessory",
+      "status": "locked_spec",
+      "tags": [
+        "jewelry"
+      ]
+    },
+    {
+      "id": "NG-ACC-SWEET-BUTTERFLIES",
+      "type": "accessory",
+      "name": "Sweet Butterflies 項鍊",
+      "category": "首飾",
+      "role": "accessory",
+      "status": "locked_spec",
+      "tags": [
+        "jewelry"
+      ]
+    },
+    {
+      "id": "NG-ACC-LUCKY-SPRING",
+      "type": "accessory",
+      "name": "Lucky Spring Butterfly 手鍊",
+      "category": "首飾",
+      "role": "accessory",
+      "status": "locked_spec",
+      "tags": [
+        "jewelry"
+      ]
+    },
+    {
+      "id": "EXT-POSE-upper80v2-P001",
+      "type": "pose",
+      "name": "胸前雙手比心（外部目錄 upper80v2_P001）",
+      "category": "外部候選",
+      "asset": "assets/pose/EXT-POSE-upper80v2-P001-front.png",
+      "role": "pose",
+      "status": "imported",
+      "tags": [
+        "external",
+        "upper80v2_P001",
+        "halfbody"
+      ]
+    },
+    {
+      "id": "EXT-OUTFIT-SUM-0212",
+      "type": "outfit",
+      "name": "黑細肩帶短版＋深藍喇叭牛仔褲（外部目錄 SUM-0212）",
+      "category": "外部候選",
+      "role": "outfit",
+      "status": "excluded_old_or_external",
+      "tags": [
+        "external",
+        "SUM-0212"
+      ]
+    },
+    {
+      "id": "NG-HAIR-01",
+      "type": "hair",
+      "name": "經典長直髮＋空氣瀏海＋反戴黑帽",
+      "category": "P0基準",
+      "status": "illustrated",
+      "notes": "自建髮型，保留空氣瀏海臉側碎髮蜂蜜棕，眉眼全露",
+      "asset": "assets/hair/NG-HAIR-01.webp"
+    },
+    {
+      "id": "NG-HAIR-02",
+      "type": "hair",
+      "name": "長直髮無帽單側塞耳後",
+      "category": "P0日常",
+      "status": "illustrated",
+      "notes": "自建髮型，保留空氣瀏海臉側碎髮蜂蜜棕，眉眼全露",
+      "asset": "assets/hair/NG-HAIR-02.webp"
+    },
+    {
+      "id": "NG-HAIR-03",
+      "type": "hair",
+      "name": "低馬尾＋空氣瀏海＋反戴黑帽",
+      "category": "P0運動",
+      "status": "illustrated",
+      "notes": "自建髮型，保留空氣瀏海臉側碎髮蜂蜜棕，眉眼全露",
+      "asset": "assets/hair/NG-HAIR-03.webp"
+    },
+    {
+      "id": "NG-HAIR-04",
+      "type": "hair",
+      "name": "高馬尾＋空氣瀏海",
+      "category": "P1手勢舞",
+      "status": "illustrated",
+      "notes": "自建髮型，保留空氣瀏海臉側碎髮蜂蜜棕，眉眼全露；無帽設定，不可亂兜帽子，造型明定才加帽",
+      "asset": "assets/hair/NG-HAIR-04.webp"
+    },
+    {
+      "id": "NG-HAIR-05",
+      "type": "hair",
+      "name": "半綁公主頭＋長直髮",
+      "category": "P1唱歌",
+      "status": "illustrated",
+      "notes": "自建髮型，保留空氣瀏海臉側碎髮蜂蜜棕，眉眼全露",
+      "asset": "assets/hair/NG-HAIR-05.webp"
+    },
+    {
+      "id": "NG-HAIR-06",
+      "type": "hair",
+      "name": "大波浪長捲髮＋空氣瀏海",
+      "category": "P1舞台",
+      "status": "illustrated",
+      "notes": "自建髮型，保留空氣瀏海臉側碎髮蜂蜜棕，眉眼全露",
+      "asset": "assets/hair/NG-HAIR-06.webp"
+    },
+    {
+      "id": "NG-HAIR-07",
+      "type": "hair",
+      "name": "長直髮C字內彎髮尾",
+      "category": "P0都會",
+      "status": "illustrated",
+      "notes": "自建髮型，保留空氣瀏海臉側碎髮蜂蜜棕，眉眼全露",
+      "asset": "assets/hair/NG-HAIR-07.webp"
+    },
+    {
+      "id": "NG-HAIR-08",
+      "type": "hair",
+      "name": "側邊低單辮＋空氣瀏海",
+      "category": "P2吉他",
+      "status": "spec_no_image_yet",
+      "notes": "自建髮型，保留空氣瀏海臉側碎髮蜂蜜棕，眉眼全露"
+    },
+    {
+      "id": "NG-HAIR-09",
+      "type": "hair",
+      "name": "雙低麻花辮＋空氣瀏海",
+      "category": "P2活潑",
+      "status": "spec_no_image_yet",
+      "notes": "自建髮型，保留空氣瀏海臉側碎髮蜂蜜棕，眉眼全露"
+    },
+    {
+      "id": "NG-HAIR-10",
+      "type": "hair",
+      "name": "低丸子頭＋空氣瀏海＋臉側碎髮",
+      "category": "P1瑜伽",
+      "status": "illustrated",
+      "notes": "自建髮型，保留空氣瀏海臉側碎髮蜂蜜棕，眉眼全露",
+      "asset": "assets/hair/NG-HAIR-10.webp"
+    },
+    {
+      "id": "NG-HAIR-11",
+      "type": "hair",
+      "name": "鎖骨Lob C字內彎（短髮番外）",
+      "category": "番外試玩",
+      "status": "illustrated_90",
+      "notes": "高風險變因，只改一項，瀏海碎髮眉眼鎖死",
+      "asset": "assets/hair/NG-HAIR-11-90.webp"
+    },
+    {
+      "id": "NG-HAIR-12",
+      "type": "hair",
+      "name": "肩上直髮（短髮番外）",
+      "category": "番外試玩",
+      "status": "illustrated_90",
+      "notes": "高風險變因，只改一項，瀏海碎髮眉眼鎖死",
+      "asset": "assets/hair/NG-HAIR-12-90.webp"
+    },
+    {
+      "id": "NG-HAIR-13",
+      "type": "hair",
+      "name": "耳下短直髮（短髮番外）",
+      "category": "番外試玩",
+      "status": "illustrated_90",
+      "notes": "高風險變因，只改一項，瀏海碎髮眉眼鎖死",
+      "asset": "assets/hair/NG-HAIR-13-90.webp"
+    },
+    {
+      "id": "NG-HAIR-C01",
+      "type": "hair",
+      "name": "奶茶棕長直（髮色番外）",
+      "category": "番外試玩",
+      "status": "illustrated",
+      "notes": "高風險變因，只改一項，瀏海碎髮眉眼鎖死",
+      "asset": "assets/hair/NG-HAIR-C01.webp"
+    },
+    {
+      "id": "NG-HAIR-C02",
+      "type": "hair",
+      "name": "深棕長直（髮色番外）",
+      "category": "番外試玩",
+      "status": "spec_no_image_yet",
+      "notes": "高風險變因，只改一項，瀏海碎髮眉眼鎖死"
+    },
+    {
+      "id": "NG-HAIR-C03",
+      "type": "hair",
+      "name": "玫瑰棕長直（髮色番外）",
+      "category": "番外試玩",
+      "status": "spec_no_image_yet",
+      "notes": "高風險變因，只改一項，瀏海碎髮眉眼鎖死"
+    },
+    {
+      "id": "NG-HAIR-C04",
+      "type": "hair",
+      "name": "霧灰棕長直（髮色番外）",
+      "category": "番外試玩",
+      "status": "spec_no_image_yet",
+      "notes": "高風險變因，只改一項，瀏海碎髮眉眼鎖死"
+    },
+    {
+      "id": "NG-HAIR-C05",
+      "type": "hair",
+      "name": "耳圈挑染（髮色番外）",
+      "category": "番外試玩",
+      "status": "spec_no_image_yet",
+      "notes": "高風險變因，只改一項，瀏海碎髮眉眼鎖死"
+    },
+    {
+      "id": "NG-OUTFIT-N01",
+      "type": "outfit",
+      "name": "招牌街頭 黑細肩帶+淺藍牛仔褲",
+      "category": "自建造型",
+      "status": "spec_no_image_yet",
+      "notes": "短版露腰腹tiny waist長腰腹段，細肩帶雙肩帶可見"
+    },
+    {
+      "id": "NG-OUTFIT-N02",
+      "type": "outfit",
+      "name": "清新約會 白細肩帶+淺灰A字短裙",
+      "category": "自建造型",
+      "status": "spec_no_image_yet",
+      "notes": "短版露腰腹tiny waist長腰腹段，細肩帶雙肩帶可見"
+    },
+    {
+      "id": "NG-OUTFIT-N03",
+      "type": "outfit",
+      "name": "輕熟都會 海軍藍+燕麥寬褲",
+      "category": "自建造型",
+      "status": "spec_no_image_yet",
+      "notes": "短版露腰腹tiny waist長腰腹段，細肩帶雙肩帶可見"
+    },
+    {
+      "id": "NG-OUTFIT-N04",
+      "type": "outfit",
+      "name": "度假鬆弛 霧藍+米白棉麻寬褲",
+      "category": "自建造型",
+      "status": "spec_no_image_yet",
+      "notes": "短版露腰腹tiny waist長腰腹段，細肩帶雙肩帶可見"
+    },
+    {
+      "id": "NG-OUTFIT-N05",
+      "type": "outfit",
+      "name": "皮克球運動 白運動背心+淺灰運動裙褲",
+      "category": "自建造型",
+      "status": "illustrated",
+      "notes": "短版露腰腹tiny waist長腰腹段，細肩帶雙肩帶可見",
+      "asset": "assets/outfit/NG-OUTFIT-N05.webp"
+    },
+    {
+      "id": "NG-OUTFIT-N06",
+      "type": "outfit",
+      "name": "瑜伽拳擊 深藍運動上衣+高腰緊身褲",
+      "category": "自建造型",
+      "status": "spec_no_image_yet",
+      "notes": "短版露腰腹tiny waist長腰腹段，細肩帶雙肩帶可見"
+    },
+    {
+      "id": "NG-OUTFIT-N07",
+      "type": "outfit",
+      "name": "工程師街頭 黑細肩帶+黑工裝褲",
+      "category": "自建造型",
+      "status": "illustrated",
+      "notes": "短版露腰腹tiny waist長腰腹段，細肩帶雙肩帶可見",
+      "asset": "assets/outfit/NG-OUTFIT-N07.webp"
+    },
+    {
+      "id": "NG-OUTFIT-N08",
+      "type": "outfit",
+      "name": "唱歌舞台 酒紅細肩帶+黑短裙",
+      "category": "自建造型",
+      "status": "spec_no_image_yet",
+      "notes": "短版露腰腹tiny waist長腰腹段，細肩帶雙肩帶可見"
+    },
+    {
+      "id": "NG-OUTFIT-N09",
+      "type": "outfit",
+      "name": "吉他休閒 白襯衫敞開+黑細肩帶+牛仔短褲",
+      "category": "自建造型",
+      "status": "spec_no_image_yet",
+      "notes": "短版露腰腹tiny waist長腰腹段，細肩帶雙肩帶可見"
+    },
+    {
+      "id": "NG-OUTFIT-N10",
+      "type": "outfit",
+      "name": "約會寫真 淺粉細肩帶+白牛仔褲",
+      "category": "自建造型",
+      "status": "spec_no_image_yet",
+      "notes": "短版露腰腹tiny waist長腰腹段，細肩帶雙肩帶可見"
+    },
+    {
+      "id": "NG-BODY-TEMPLATE-01",
+      "type": "body",
+      "name": "完美身形體態範本（頸部以下）",
+      "category": "體態範本",
+      "asset": "assets/character/NG-BODY-TEMPLATE-01.webp",
+      "status": "scene_template_pickleball",
+      "notes": "Hill完美允收版頸部以下截圖，94-63-93豐滿版沙漏，只取身形體態不取臉"
+    },
+    {
+      "id": "NG-BODY-TEMPLATE-02",
+      "type": "body",
+      "name": "身型範例（正常版頸部以下）",
+      "category": "體態範本",
+      "asset": "assets/character/NG-BODY-TEMPLATE-02.webp",
+      "status": "main_body_template",
+      "notes": "正常版無球拍頸部以下，只取身形體態"
+    },
+    {
+      "id": "NG-BODY-TEMPLATE-03",
+      "type": "body",
+      "name": "身型範例（胸小一號頸部以下）",
+      "category": "體態範本",
+      "asset": "assets/character/NG-BODY-TEMPLATE-03.webp",
+      "status": "variant_smaller_bust",
+      "notes": "胸小一號版，只取身形"
+    },
+    {
+      "id": "NG-BODY-MANNEQUIN-01",
+      "type": "body",
+      "name": "身形玩偶框架範本",
+      "category": "素描框架",
+      "asset": "assets/character/NG-BODY-MANNEQUIN-01.webp",
+      "status": "template",
+      "notes": "素描架構：先框架形體再五官外型，94-63-93比例"
+    },
+    {
+      "id": "NG-FACE-MANNEQUIN-01",
+      "type": "character",
+      "name": "臉部框架玩偶範本",
+      "category": "素描框架",
+      "asset": "assets/character/NG-FACE-MANNEQUIN-01.webp",
+      "status": "template",
+      "notes": "臉型五官比例框架，只定比例不生身份"
+    },
+    {
+      "id": "NG-HAIR-14",
+      "type": "hair",
+      "name": "鎖骨Lob低馬尾（短髮番外）",
+      "category": "番外試玩",
+      "status": "illustrated_90",
+      "notes": "90法模板，空氣瀏海碎髮眉眼鎖死",
+      "asset": "assets/hair/NG-HAIR-14-90.webp"
+    },
+    {
+      "id": "NG-HAIR-15",
+      "type": "hair",
+      "name": "肩上微捲（短髮番外）",
+      "category": "番外試玩",
+      "status": "illustrated_90",
+      "notes": "90法模板，空氣瀏海碎髮眉眼鎖死",
+      "asset": "assets/hair/NG-HAIR-15-90.webp"
+    }
+  ]
+}
